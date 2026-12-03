@@ -8,8 +8,8 @@ reads is exactly this string.
 import os
 
 ENTRY = (
-    "Check-in took three of my lifetimes, and the room had one bed, "
-    "one lamp, and a view of a brick wall. One star."
+    "The Wi-Fi password was twenty-six characters long, changed daily, "
+    "and printed too small for my second set of eyes. Would not return."
 )
 
 
